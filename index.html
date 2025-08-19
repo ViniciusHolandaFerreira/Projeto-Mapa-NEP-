@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projeto Mapa</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+  <div id="container">
+    <div id="infos">
+        <div id="logo">
+            <img src="https://cdn-icons-png.flaticon.com/512/2702/2702604.png" alt="imagem marcador do google maps">
+        </div>
+      <div>
+        <label for="lat">Latitude:</label>
+        <input type="number" id="lat" placeholder="-3.71839" required>
+      </div>
+      <div>
+        <label for="log">Longitude:</label>
+        <input type="number" id="log" placeholder="-38.5434" required>
+      </div>
+      <div>
+        <label for="name">Nome:</label>
+        <input type="text" id="name" placeholder="Ponto de interesse" required>
+      </div>
+      <div>
+        <label for="type">Tipo:</label>
+        <select id="type">
+            <option value="padrao" selected>📍 padrão</option>
+            <option value="ensino">🔵 ensino</option>
+            <option value="turismo">🟢 turismo</option>
+            <option value="outros">🟡 outros</option>
+        </select>
+      </div>
+      <div>
+        <label for="desc">Descrição:</label>
+        <textarea id="desc" placeholder="Descrição do ponto" rows="4"></textarea>
+      </div>
+      <button id="btn">Adicionar Ponto</button>
+    </div>
+    <div id="map"></div>
+  </div>
+
+  <script src="script.js"></script>
+  <script async defer src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBf3yZoNoZQVz_xzi2byaT-TgliuSCsItY&loading=async&callback=initMap&language=pt-br"></script>
+</body>
+</html>
